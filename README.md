@@ -90,6 +90,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Modal SDK](https://github.com/modal-labs/modal-client) - Starts cloud sandboxes and invokes deployed functions from application code.
 - [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) - Creates and manages isolated execution environments for agent tasks.
 - [Portkey AI Gateway](https://github.com/Portkey-AI/gateway) - Routes model requests across providers with configurable retries and fallbacks.
+- [SocialMCP](https://getsocialmcp.com/) - Gives agents an MCP server, CLI and REST API for managing a social publishing calendar.
 
 ## Visual Platforms
 
