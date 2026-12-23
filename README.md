@@ -7,7 +7,7 @@ Build and run AI agents. Choose components for a single task, combine them into 
 
 ⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
 
-> **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-ai-agent-tools/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
+[![Sponsor](https://pricekit.link/github/cat/MKe4Ue.svg?text=Sponsor&color=b02968&motion=1)](https://pricekit.link/MKe4Ue)
 
 ## Find a tool
 
@@ -46,6 +46,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [LangMem](https://github.com/langchain-ai/langmem) - Extracts facts from conversations and uses feedback to refine agent prompts.
 - [Letta](https://github.com/letta-ai/letta) - Keeps agent state and editable memory across conversations.
 - [Mem0](https://github.com/mem0ai/mem0) - Extracts and retrieves user preferences from past interactions to personalize replies.
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Shares one cloud memory across Claude Code, Codex, Cursor and other Agents, where the standalone MCP server saves the memories written through its tools, while the full connector can upload session transcripts and the service does not automatically redact secrets.
 - [Supermemory](https://github.com/supermemoryai/supermemory) - Indexes documents and conversations so agents can retrieve context through an API.
 
 ## Browser Agents
